@@ -2,7 +2,7 @@
 The first project task 1 : Basic network sniffer
 (1) Open the python file on VS code and use the steps to run the network sniffer
 (2) Make a virtual machine
-RUN: python - m venv sniffer-#en
+RUN: python -m venv sniffer-#en
 (3) Activate it 
 RUN: sniffer-#en/bin/activate
 (4) Install scapy
